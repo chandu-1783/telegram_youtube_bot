@@ -295,6 +295,8 @@ MIT License — see [LICENSE](LICENSE) file.
 <img width="1564" height="930" alt="Screenshot 2026-02-28 215937" src="https://github.com/user-attachments/assets/4426f835-a1c9-4b5c-a6ed-3d6501ed31ee" />
 <img width="1164" height="785" alt="Screenshot 2026-02-28 215959" src="https://github.com/user-attachments/assets/2dea097c-fc5c-4d56-a9b5-f5d07e4c8b22" />
 <img width="1331" height="784" alt="Screenshot 2026-02-28 220025" src="https://github.com/user-attachments/assets/802ccf30-8c16-4a1c-9bb4-17495576112c" />
+<img width="1252" height="788" alt="Screenshot 2026-02-28 220045" src="https://github.com/user-attachments/assets/5ed1e158-c7f6-438d-8625-657c00590e79" />
+
 
 
 
